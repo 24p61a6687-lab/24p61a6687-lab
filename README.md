@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi 👋, I'm Lucky Charan Kalva
 
-<!--
-**24p61a6687-lab/24p61a6687-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech 3rd Year | Artificial Intelligence & Machine Learning Student
 
-Here are some ideas to get you started:
+🎓 Pursuing B.Tech in Artificial Intelligence and Machine Learning at VBIT.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Interested in Python Programming, Machine Learning and Artificial Intelligence.
+
+🌱 Currently learning and improving my programming skills.
+
+🛠️ Skills:
+- Python
+- Java
+- SQL
+- HTML
+
+🎯 Goal: To become an AI/ML Engineer and gain practical industry experience.
+
+🤝 Open to learning, collaboration and internship opportunities.
+
+📫 Connect with me on LinkedIn:(https://www.linkedin.com/in/luckycharan-k-b828a0384/)
